@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+<meta name="theme-color" content="#0b0b0b" />
+<title>NOIR CAFÉ — Crafted Coffee Experience</title>
+<meta name="description" content="Specialty coffee, handcrafted desserts and a premium atmosphere in the heart of the city." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- LOADER -->
+<div class="loader" id="loader">
+  <div class="loader__inner">
+    <div class="loader__logo">NOIR</div>
+    <div class="loader__bar"><span></span></div>
+  </div>
+</div>
+
+<!-- CUSTOM CURSOR -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- NAVBAR -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#home" class="nav__logo">NOIR<span>.</span></a>
+    <nav class="nav__links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav__right">
+      <button class="btn btn--ghost cart-btn" id="cartBtn">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+      <a href="#booking" class="btn btn--primary nav__cta">Reserve Table</a>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home">Home</a>
+  <a href="#menu">Menu</a>
+  <a href="#about">About</a>
+  <a href="#gallery">Gallery</a>
+  <a href="#reviews">Reviews</a>
+  <a href="#contact">Contact</a>
+  <a href="#booking" class="btn btn--primary">Reserve Table</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero__bg">
+    <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=2000&q=80" alt="Premium coffee shop interior" />
+    <div class="hero__overlay"></div>
+    <div class="hero__lights"></div>
+  </div>
+
+  <div class="hero__content">
+    <div class="hero__tag glass">● Open today · 7:00 — 23:00</div>
+    <h1 class="hero__title">
+      <span class="reveal">Crafted</span>
+      <span class="reveal italic">Coffee</span>
+      <span class="reveal">Experience.</span>
+    </h1>
+    <p class="hero__sub reveal">Specialty coffee, handcrafted desserts and a premium atmosphere — designed for the modern connoisseur.</p>
+    <div class="hero__cta reveal">
+      <a href="#menu" class="btn btn--primary btn--lg">Order Now →</a>
+      <a href="#menu" class="btn btn--ghost btn--lg">Explore Menu</a>
+    </div>
+
+    <div class="hero__meta">
+      <div><strong>4.9</strong><span>★ rating</span></div>
+      <div><strong>10k+</strong><span>guests</span></div>
+      <div><strong>15</strong><span>signature blends</span></div>
+    </div>
+  </div>
+
+  <div class="hero__scroll">scroll ↓</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee__track">
+    <span>Single Origin</span><span>•</span><span>Hand Brewed</span><span>•</span><span>Roasted Daily</span><span>•</span><span>Specialty Beans</span><span>•</span><span>Crafted with Care</span><span>•</span><span>Since 2019</span><span>•</span>
+    <span>Single Origin</span><span>•</span><span>Hand Brewed</span><span>•</span><span>Roasted Daily</span><span>•</span><span>Specialty Beans</span><span>•</span><span>Crafted with Care</span><span>•</span><span>Since 2019</span><span>•</span>
+  </div>
+</div>
+
+<!-- MENU -->
+<section class="section" id="menu">
+  <div class="container">
+    <div class="section__head">
+      <div class="eyebrow">— Our Menu</div>
+      <h2 class="section__title">A menu <em>crafted</em><br/>for every moment.</h2>
+      <p class="section__sub">From single-origin espresso to seasonal pastries — every item is made in-house with intention.</p>
+    </div>
+
+    <div class="tabs" id="tabs">
+      <button class="tab active" data-cat="coffee">Coffee</button>
+      <button class="tab" data-cat="signature">Signature</button>
+      <button class="tab" data-cat="desserts">Desserts</button>
+      <button class="tab" data-cat="bakery">Bakery</button>
+    </div>
+
+    <div class="grid menu-grid" id="menuGrid"></div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section section--dark" id="gallery">
+  <div class="container">
+    <div class="section__head">
+      <div class="eyebrow">— Gallery</div>
+      <h2 class="section__title">Moments<br/><em>from the bar.</em></h2>
+    </div>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1559496417-e7f25cb247f3?auto=format&fit=crop&w=900&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?auto=format&fit=crop&w=900&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?auto=format&fit=crop&w=900&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1525480122447-64809d765a3f?auto=format&fit=crop&w=900&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1497636577773-f1231844b336?auto=format&fit=crop&w=900&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=900&q=80" alt="">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+  <div class="container about__grid">
+    <div class="about__text">
+      <div class="eyebrow">— Our Story</div>
+      <h2 class="section__title">Where coffee<br/>becomes <em>ritual.</em></h2>
+      <p>Founded in 2019 by a barista from Kyoto and a pastry chef from Paris, NOIR was born from a single obsession: making the most thoughtful cup of coffee in the city.</p>
+      <p>Every bean is sourced from small farms, roasted in-house, and brewed by hand. Every dessert is built fresh, every morning, in our open kitchen.</p>
+
+      <div class="stats">
+        <div><span class="stat" data-target="10000">0</span><small>Happy Customers</small></div>
+        <div><span class="stat" data-target="15">0</span><small>Signature Coffees</small></div>
+        <div><span class="stat" data-target="49" data-divide="10">0</span><small>★ Rating</small></div>
+      </div>
+    </div>
+    <div class="about__img">
+      <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=1200&q=80" alt="Barista crafting coffee">
+      <div class="about__badge glass">Est. 2019<br/><span>NOIR · Tokyo / Paris</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section section--dark" id="reviews">
+  <div class="container">
+    <div class="section__head">
+      <div class="eyebrow">— Reviews</div>
+      <h2 class="section__title">Loved by<br/><em>thousands.</em></h2>
+    </div>
+    <div class="reviews" id="reviews-track">
+      <article class="review glass">
+        <div class="stars">★★★★★</div>
+        <p>"The best flat white I've had outside of Melbourne. The space feels like a film set."</p>
+        <div class="review__author">
+          <img src="https://i.pravatar.cc/100?img=47" alt="">
+          <div><strong>Amelia Sato</strong><small>Food Writer</small></div>
+        </div>
+      </article>
+      <article class="review glass">
+        <div class="stars">★★★★★</div>
+        <p>"NOIR is the rare café where the design matches the quality of the cup. Quiet luxury."</p>
+        <div class="review__author">
+          <img src="https://i.pravatar.cc/100?img=12" alt="">
+          <div><strong>Marc Lefèvre</strong><small>Architect</small></div>
+        </div>
+      </article>
+      <article class="review glass">
+        <div class="stars">★★★★★</div>
+        <p>"Their seasonal cheesecake ruined every other cheesecake for me. Worth the flight."</p>
+        <div class="review__author">
+          <img src="https://i.pravatar.cc/100?img=32" alt="">
+          <div><strong>Yuna Kim</strong><small>Creator</small></div>
+        </div>
+      </article>
+      <article class="review glass">
+        <div class="stars">★★★★★</div>
+        <p>"I work from NOIR three days a week. The wifi, the music, the espresso — everything just clicks."</p>
+        <div class="review__author">
+          <img src="https://i.pravatar.cc/100?img=15" alt="">
+          <div><strong>Daniel Cruz</strong><small>Designer</small></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="section booking" id="booking">
+  <div class="container booking__grid">
+    <div>
+      <div class="eyebrow">— Reserve</div>
+      <h2 class="section__title">Book your<br/><em>experience.</em></h2>
+      <p>Limited seating each evening for a quieter, more intentional service. Reserve your table below.</p>
+      <ul class="booking__list">
+        <li>• Curated tasting flight available</li>
+        <li>• Private back room for groups of 6+</li>
+        <li>• Vegan & gluten-free menu on request</li>
+      </ul>
+    </div>
+
+    <form class="form glass" id="bookingForm" novalidate>
+      <div class="form__row">
+        <label>Name<input type="text" name="name" required placeholder="Your full name"></label>
+        <label>Email<input type="email" name="email" required placeholder="you@email.com"></label>
+      </div>
+      <div class="form__row">
+        <label>Guests
+          <select name="guests" required>
+            <option value="">Select</option>
+            <option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6+</option>
+          </select>
+        </label>
+        <label>Date<input type="date" name="date" required></label>
+        <label>Time<input type="time" name="time" required></label>
+      </div>
+      <button type="submit" class="btn btn--primary btn--lg btn--full">Book Experience →</button>
+      <div class="form__msg" id="formMsg"></div>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer" id="contact">
+  <div class="container footer__grid">
+    <div>
+      <a href="#home" class="nav__logo nav__logo--lg">NOIR<span>.</span></a>
+      <p class="footer__tag">Crafted Coffee Experience.<br/>Since 2019.</p>
+    </div>
+    <div>
+      <h4>Visit</h4>
+      <p>24 Aoyama Street<br/>Tokyo · Japan</p>
+    </div>
+    <div>
+      <h4>Hours</h4>
+      <p>Mon — Fri · 7:00 — 23:00<br/>Sat — Sun · 8:00 — 00:00</p>
+    </div>
+    <div>
+      <h4>Newsletter</h4>
+      <form class="newsletter" id="newsletter">
+        <input type="email" placeholder="your@email.com" required>
+        <button class="btn btn--primary">Join</button>
+      </form>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Twitter">X</a>
+        <a href="#" aria-label="TikTok">TT</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer__bottom">
+    <span>© 2026 NOIR Café. All rights reserved.</span>
+    <span>Designed in Tokyo · Brewed worldwide.</span>
+  </div>
+</footer>
+
+<!-- CART SIDEBAR -->
+<aside class="cart" id="cart">
+  <div class="cart__head">
+    <h3>Your Order</h3>
+    <button id="cartClose" aria-label="Close">✕</button>
+  </div>
+  <div class="cart__items" id="cartItems"></div>
+  <div class="cart__foot">
+    <div class="cart__total"><span>Total</span><strong id="cartTotal">$0.00</strong></div>
+    <button class="btn btn--primary btn--full btn--lg">Checkout →</button>
+  </div>
+</aside>
+<div class="cart-backdrop" id="cartBackdrop"></div>
+
+<!-- FLOATING ORDER BUTTON -->
+<button class="fab" id="fab">
+  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 7h12l-1.2 11a2 2 0 0 1-2 1.8H9.2a2 2 0 0 1-2-1.8L6 7z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+  Order
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
